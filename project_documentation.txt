@@ -1,0 +1,45 @@
+InstaLoom – Project Documentation
+
+InstaLoom is a full-stack social media application built with React, Node.js, Express, MongoDB, JWT authentication, and Cloudinary.
+
+Main Features:
+- User registration and login
+- Create text and image posts
+- Like, comment, save, follow, and delete posts
+- User profiles and activity pages
+- Discover users and posts
+- Read-only admin dashboard
+- Responsive login and application UI
+
+Technology Stack:
+- Frontend: React, Vite, React Router, Axios, Bootstrap
+- Backend: Node.js, Express.js, Mongoose
+- Database: MongoDB
+- Authentication: JWT and bcryptjs
+- Image Storage: Cloudinary
+- Uploads: Multer
+
+Project Setup:
+1. Install backend dependencies:
+   cd backend
+   npm install
+
+2. Configure backend/.env with MongoDB, JWT, Cloudinary, and admin details.
+
+3. Create the admin account:
+   npm run seed:admin
+
+4. Start the backend:
+   npm run dev
+
+5. Install and start the frontend:
+   cd frontend
+   npm install
+   npm run dev
+
+Local URLs:
+- Frontend: http://localhost:5173
+- Backend: http://localhost:5000
+
+Important Status:
+This project has not been deployed anywhere. It is currently available only in the local development environment. No production URL is available yet.
