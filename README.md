@@ -75,7 +75,7 @@ Update `backend/.env`:
 ```env
 PORT=5000
 MONGO_URI=mongodb://127.0.0.1:27017/instaloom
-JWT_SECRET=replace-with-a-long-random-secret
+JWT_SECRET=My_super_json_webtoken_secret_key
 FRONTEND_URL=http://localhost:5173
 
 CLOUDINARY_CLOUD_NAME=
